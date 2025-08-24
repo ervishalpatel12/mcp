@@ -1,0 +1,10 @@
+2025-08-24T18:52:27.672+02:00  INFO 36840 --- [mcp] [main] com.techwish.mvc.MvcApplicationTests     : Starting MvcApplicationTests using Java 21.0.6 with PID 36840 (started by ervis in C:\Users\ervis\workspace\JavaProjects\springMcp\mcp)
+2025-08-24T18:52:27.676+02:00  INFO 36840 --- [mcp] [main] com.techwish.mvc.MvcApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2025-08-24T18:52:28.395+02:00  INFO 36840 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-24T18:52:28.449+02:00  INFO 36840 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-24T18:52:28.449+02:00  INFO 36840 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-24T18:52:28.449+02:00  INFO 36840 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-24T18:52:28.449+02:00  INFO 36840 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-24T18:52:28.540+02:00  INFO 36840 --- [mcp] [main] com.techwish.mvc.MvcApplicationTests     : Started MvcApplicationTests in 1.133 seconds (process running for 1.948)
+2025-08-24T18:52:30.364+02:00  INFO 10264 --- [mcp] [main] com.techwish.mvc.MvcApplication          : Starting MvcApplication using Java 21.0.6 with PID 10264 (C:\Users\ervis\workspace\JavaProjects\springMcp\mcp\target\classes started by ervis in C:\Users\ervis\workspace\JavaProjects\springMcp\mcp)
+2025-08-24T18:52:30.366+02:00  INFO 10264 --- [mcp] [main] com.techwish.mvc.MvcApplication          : No active profile set, falling back to 1 default profile: "default"

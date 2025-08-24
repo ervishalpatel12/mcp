@@ -1,0 +1,8 @@
+2025-08-24T23:01:09.490+02:00  INFO 38276 --- [mcp] [main] com.techwish.mvc.MvcApplication          : Starting MvcApplication using Java 21.0.6 with PID 38276 (C:\Users\ervis\workspace\JavaProjects\springMcp\mcp\target\classes started by ervis in C:\Users\ervis\workspace\JavaProjects\springMcp\mcp)
+2025-08-24T23:01:09.493+02:00  INFO 38276 --- [mcp] [main] com.techwish.mvc.MvcApplication          : No active profile set, falling back to 1 default profile: "default"
+2025-08-24T23:01:10.254+02:00  INFO 38276 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-24T23:01:10.336+02:00  INFO 38276 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-24T23:01:10.338+02:00  INFO 38276 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-24T23:01:10.339+02:00  INFO 38276 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-24T23:01:10.339+02:00  INFO 38276 --- [mcp] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-24T23:01:10.433+02:00  INFO 38276 --- [mcp] [main] com.techwish.mvc.MvcApplication          : Started MvcApplication in 1.387 seconds (process running for 1.695)
